@@ -1,0 +1,6 @@
+# unitree_sdk2_python 需从源码安装：pip install -e unitree_sdk2_python
+mujoco>=3.3
+onnxruntime
+numpy
+opencv-python-headless
+mjviser

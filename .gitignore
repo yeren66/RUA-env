@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
+*.mp4
+/unitree_mujoco/
+/unitree_sdk2_python/
